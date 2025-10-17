@@ -5,7 +5,7 @@ django-apptemplates==1.5
 django-admin-interface==0.28.9
 django-translation-aliases==0.1.0
 Django==4.2.20
-docutils==0.21.2
+docutils==0.22.2
 Markdown==3.7
 cmarkgfm==0.6.0
 Pillow==10.4.0
